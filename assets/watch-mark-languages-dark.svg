@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="34" viewBox="0 0 400 34" role="img">
+<title>PHP 36%, TypeScript 33%, Svelte 27%, Other 4%</title>
+<clipPath id="round"><rect width="400" height="8" rx="4"/></clipPath>
+<g clip-path="url(#round)"><rect x="0.0" width="141.8" height="8" fill="#4F5D95"/><rect x="143.8" width="130.0" height="8" fill="#3178c6"/><rect x="275.9" width="106.4" height="8" fill="#ff3e00"/><rect x="384.2" width="15.8" height="8" fill="#8b949e"/></g>
+<text y="28" style="font:12px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"><tspan fill="#4F5D95">●</tspan><tspan dx="5" fill="#f0f6fc" font-weight="600">PHP</tspan><tspan dx="4" fill="#9198a1">36%</tspan><tspan dx="12" fill="#3178c6">●</tspan><tspan dx="5" fill="#f0f6fc" font-weight="600">TypeScript</tspan><tspan dx="4" fill="#9198a1">33%</tspan><tspan dx="12" fill="#ff3e00">●</tspan><tspan dx="5" fill="#f0f6fc" font-weight="600">Svelte</tspan><tspan dx="4" fill="#9198a1">27%</tspan><tspan dx="12" fill="#8b949e">●</tspan><tspan dx="5" fill="#f0f6fc" font-weight="600">Other</tspan><tspan dx="4" fill="#9198a1">4%</tspan></text>
+</svg>

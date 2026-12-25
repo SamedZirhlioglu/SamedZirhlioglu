@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="208" viewBox="0 0 720 177" role="img">
+<title>A git graph: first computer in 2005, first program in 2011, then desktop, web, Android, games and cybersecurity, up to Watch Mark and Silent Spirits</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;font-size:14px}
+.lane{stroke-dasharray:1;animation:draw ease-out both}
+.show{animation:show .4s ease-out both}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes show{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.lane,.show{animation:none}}
+</style>
+<g fill="none" stroke-width="3" stroke-linecap="round">
+<path class="lane" pathLength="1" d="M6 96H404" stroke="#656c76" style="animation-duration:1.1s;animation-delay:0.0s"/>
+<path class="lane" pathLength="1" d="M116 96C136 96 136 146 156 146H326C346 146 346 96 366 96" stroke="#ab7df8" style="animation-duration:0.8s;animation-delay:0.3s"/>
+<path class="lane" pathLength="1" d="M276 96C296 96 296 46 316 46H606" stroke="#3fb950" style="animation-duration:0.9s;animation-delay:0.7s"/>
+<path class="lane" pathLength="1" d="M404 96C424 96 424 146 444 146H606" stroke="#f0883e" style="animation-duration:0.6s;animation-delay:1.0s"/>
+</g>
+<g fill="#656c76"><circle class="show" cx="6" cy="96" r="6" style="animation-delay:0.14s"/><circle class="show" cx="116" cy="96" r="6" style="animation-delay:0.41s"/><circle class="show" cx="236" cy="96" r="6" style="animation-delay:0.69s"/><circle class="show" cx="344" cy="96" r="6" style="animation-delay:0.96s"/></g>
+<g fill="#ab7df8"><circle class="show" cx="176" cy="146" r="6" style="animation-delay:0.43s"/><circle class="show" cx="250" cy="146" r="6" style="animation-delay:0.70s"/><circle class="show" cx="318" cy="146" r="6" style="animation-delay:0.97s"/></g>
+<g fill="#3fb950"><circle class="show" cx="334" cy="46" r="6" style="animation-delay:0.81s"/><circle class="show" cx="420" cy="46" r="6" style="animation-delay:1.04s"/><circle class="show" cx="492" cy="46" r="6" style="animation-delay:1.26s"/><circle class="show" cx="560" cy="46" r="6" style="animation-delay:1.49s"/></g>
+<g fill="#f0883e"><circle class="show" cx="462" cy="146" r="6" style="animation-delay:1.10s"/><circle class="show" cx="524" cy="146" r="6" style="animation-delay:1.30s"/><circle class="show" cx="570" cy="146" r="6" style="animation-delay:1.50s"/></g>
+<g class="show" fill="#9198a1" style="animation-delay:.6s">
+<text x="0" y="60" fill="#f0f6fc" font-weight="600">2005</text><text x="0" y="79">first computer</text>
+<text x="110" y="60" fill="#f0f6fc" font-weight="600">2011</text><text x="110" y="79">first program</text>
+<text x="236" y="79" text-anchor="middle">desktop</text>
+<text x="344" y="79" text-anchor="middle">Android</text>
+<text x="334" y="30" text-anchor="middle">web</text>
+<text x="170" y="172">cybersecurity</text>
+<text x="462" y="172" text-anchor="middle">games</text>
+</g>
+<g class="show" style="animation-delay:1.6s"><rect x="606" y="30" width="113" height="32" rx="16" fill="#3fb950" fill-opacity=".12" stroke="#3fb950" stroke-width="1.5"/><text x="662.5" y="51" text-anchor="middle" fill="#f0f6fc" font-weight="600">Watch Mark</text></g>
+<g class="show" style="animation-delay:1.6s"><rect x="606" y="130" width="113" height="32" rx="16" fill="#f0883e" fill-opacity=".12" stroke="#f0883e" stroke-width="1.5"/><text x="662.5" y="151" text-anchor="middle" fill="#f0f6fc" font-weight="600">Silent Spirits</text></g>
+</svg>
